@@ -1,7 +1,7 @@
-[project]
+﻿[project]
 name = "ml-drills"
 version = "0.1.0"
-description = "Add your description here"
+description = "Small, runnable drills from my Classic ML study program"
 readme = "README.md"
 authors = [
     { name = "Vladimir Repetsky", email = "159556823+VladimirRepetsky@users.noreply.github.com" }
