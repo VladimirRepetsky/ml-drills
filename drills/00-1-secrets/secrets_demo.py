@@ -1,15 +1,14 @@
-"""secrets_demo.py — читаем ключ из .env, печатаем только маску."""
+﻿"""secrets_demo.py - read a key from .env, print a mask only."""
+
 import os
-from pathlib import Path
 
 from dotenv import load_dotenv
 
-ROOT = Path(__file__).resolve().parent
-loaded = load_dotenv(ROOT / ".env")
-print(".env загружен:", loaded)
+loaded = load_dotenv()
+print(".env loaded:", loaded)
 
 key = os.getenv("DUMMY_API_KEY")
 if not key:
-    raise SystemExit("DUMMY_API_KEY не задан. Скопируй .env.example в .env и заполни.")
+    raise SystemExit("DUMMY_API_KEY is not set. Copy .env.example to .env and fill it in.")
 
-print("DUMMY_API_KEY: *** (длина", len(key), ")")
+print("DUMMY_API_KEY: *** (length", len(key), ")")
