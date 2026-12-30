@@ -1,0 +1,84 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- окружения ----
+.venv/
+venv/
+
+# ---- секреты ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+access_token
+
+# ---- данные (живут в _datasets вне репозитория) ----
+_datasets/
+data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.db
+*.sqlite3
+*.duckdb
+# маленькие фикстуры для тестов и примеров — берём
+!tests/fixtures/*.csv
+!samples/*.csv
+
+# ---- модели и артефакты обучения ----
+models/
+checkpoints/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.ckpt
+*.onnx
+outputs/
+runs/
+mlruns/
+wandb/
+lightning_logs/
+catboost_info/
+*.log
+
+# ---- ноутбуки ----
+.ipynb_checkpoints/
+# сами .ipynb коммитим; outputs убирает nbstripout
+
+# ---- кэши инструментов ----
+.cache/
+.dvc/cache/
+
+# ---- архивы ----
+*.zip
+*.7z
+*.tar.gz
+
+# ---- редакторы ----
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ---- ОС и офис ----
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.docx
+*.tmp
+# generated report with an absolute interpreter path (lesson from 00.2.05)
+versions.txt
